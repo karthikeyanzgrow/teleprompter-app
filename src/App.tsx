@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react'
-import { Play, Square, Settings, Type, AlignLeft, AlignCenter, AlignRight, FlipHorizontal, Plus, Trash2, Pause, Download, Maximize, FileText, X, Video, RefreshCw, Camera, Mic, Target, ArrowUp, ArrowDown, UploadCloud, Menu } from 'lucide-react'
+import { Play, Square, Settings, Type, AlignLeft, AlignCenter, AlignRight, FlipHorizontal, Plus, Trash2, Pause, Download, Maximize, FileText, X, Video, RefreshCw, Camera, Mic, Target, ArrowUp, ArrowDown, Menu } from 'lucide-react'
 import fixWebmDuration from 'fix-webm-duration'
 
 type AppMode = 'setup' | 'countdown' | 'recording' | 'playback'
